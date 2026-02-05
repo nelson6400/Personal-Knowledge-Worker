@@ -1,0 +1,6 @@
+  credentials/
+  tokens/
+  personal_db/
+  __pycache__/
+  *.pyc
+  .env
